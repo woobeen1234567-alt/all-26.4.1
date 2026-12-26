@@ -1,0 +1,14 @@
+name: WildServer
+version: 1.0.0
+main: kr.wildserver.WildServer
+api-version: "26.4"
+description: 야생서버 올인원 (철 교환, 농작물, 땅, 안전 기능)
+commands:
+  교환:
+    description: 철 교환
+    usage: /교환 <다이아|파편|네더라이트> [개수|전체]
+    aliases: [exchange, trade]
+  땅팔기:
+    description: 내 땅 팔기
+    usage: /땅팔기
+    aliases: [landsell, sellland]
